@@ -1,43 +1,43 @@
 {
-  "edition": "2026-12-02",
-  "edition_label": "2026年12月2日（水）",
+  "edition": "2026-12-03",
+  "edition_label": "2026年12月3日（木）",
   "tagline": "毎日3本だけ、お届けします。",
   "items": [
     {
-      "id": "20261202-01",
-      "category": "手技・徒手療法",
-      "title": "化学療法誘発性末梢神経障害（CIPN）へのマッサージ・リフレクソロジー・指圧のSR&MA──QoL改善でSMD=1.05の有意な効果を確認、ただしエビデンスの確実性は低〜非常に低い（Supportive Care in Cancer；doi:10.1007/s00520-026-10530-3；PMID:41792539；2026年3月）",
-      "source": "Supportive Care in Cancer（Effectiveness of manual interventions on overall symptoms, pain and quality of life in patients with chemotherapy-induced peripheral neuropathy: a systematic review and meta-analysis；doi:10.1007/s00520-026-10530-3；PMID:41792539；Support Care Cancer 34(4):288；2026年3月7日）",
-      "source_url": "https://link.springer.com/article/10.1007/s00520-026-10530-3",
-      "summary": "化学療法誘発性末梢神経障害（CIPN）患者を対象に、マッサージ（4研究）・リフレクソロジー（4研究）・指圧（3研究）の計11件のRCTを統合したSR&MAが、Supportive Care in Cancer（doi:10.1007/s00520-026-10530-3；2026年3月7日）に掲載された。徒手介入はCIPNの中核症状（しびれ・灼熱感・疼痛等）の軽減と疼痛改善において低〜非常に低い確実性のエビデンスを示した。QoL（生活の質）においてはプールド効果量SMD=1.05（P<0.00001）と統計的に有意かつ臨床的に意義のある改善が確認された。睡眠の質への改善示唆も報告された。ただし研究間の高い異質性（heterogeneity）とバイアスリスクが存在し、著者らはエビデンスの確実性の低さを踏まえた慎重な解釈を求めている。",
-      "harry_take": "がん化学療法中の患者さんへの施術において、マッサージや指圧などの徒手的アプローチがQoL改善につながりうるという根拠が11件のRCTで示されました🦔 確実性は低〜非常に低いですし、適用前には医師や担当者との連携確認が大前提ですが、CIPNで悩む患者さんやご家族から『何かできることは？』と聞かれた際に、このエビデンスを参考情報として丁寧に添えられる選択肢が一つ広がりました。"
+      "id": "20261203-01",
+      "category": "鍼灸・東洋医学",
+      "title": "難治性足底腱膜炎への鍼治療RCT（120名・16週）──高強度鍼治療群が待機コントロール群と比較し有意な疼痛軽減を16週まで維持、シャムなしの限界に注意（Complementary Therapies in Medicine；doi:10.1016/j.ctim.2026.103329；PMID:41713561；2026年）",
+      "source": "Complementary Therapies in Medicine（Efficacy of acupuncture for chronic recalcitrant plantar fasciitis: A randomized trial；Wang W et al.；doi:10.1016/j.ctim.2026.103329；PMID:41713561；Complement Ther Med 97:103329；2026年）",
+      "source_url": "https://doi.org/10.1016/j.ctim.2026.103329",
+      "summary": "保存療法に抵抗する慢性足底腱膜炎患者120名を対象に、高強度鍼治療（n=60）・低強度鍼治療（n=30）・待機コントロール（n=30）の2:1:1無作為化比較試験が実施された（Wang W et al.；Complement Ther Med 97:103329；doi:10.1016/j.ctim.2026.103329；2026年）。109名が試験を完了し、高強度鍼治療群は待機コントロール群と比較して疼痛の有意な軽減を示し、その効果は16週の追跡期間中持続した。低強度鍼治療群でも疼痛改善傾向が認められたが、高強度群より効果量は低かった。本試験にはシャム（偽鍼）コントロール群が設定されておらず、プラセボ効果の除外が行われていないため、効果の解釈には留意が必要。",
+      "harry_take": "足底腱膜炎は「なかなか治りにくい」症状の代表格ですが、このRCTでは高強度鍼が16週まで効果を維持しました🦔 患者さんに「すぐよくなります」ではなく「一緒に経過を見ていきましょう」と経過観察を前提にした関わりを設計することが、長期的な信頼関係の構築につながります。シャム群なしの点は説明時にも正直に添えておきたいところです。"
     },
     {
-      "id": "20261202-02",
-      "category": "栄養・食事",
-      "title": "地中海食が成人の炎症バイオマーカーを有意に低下──33RCT・3476名のSR&MAでhs-CRP・IL-6・IL-17の改善を確認、TNF-α・通常CRPへの有意差なし（Nutrition Reviews；doi:10.1093/nutrit/nuaf213；PMID:41211687；2026年）",
-      "source": "Nutrition Reviews（Mediterranean Diet Reduces Inflammation in Adults: A Systematic Review and Meta-analysis of Randomized Controlled Trials；doi:10.1093/nutrit/nuaf213；PMID:41211687；Nutr Rev 84(9):1776；2026年）",
-      "source_url": "https://academic.oup.com/nutritionreviews/article-abstract/84/9/1776/8317880",
-      "summary": "33件のRCT（参加者3,476名）を統合したSR&MAが、成人を対象に地中海食の実践が炎症バイオマーカーに与える影響を検討した（Nutrition Reviews；doi:10.1093/nutrit/nuaf213；PMID:41211687；2026年）。地中海食群は対照食群と比較して、高感度C反応性蛋白（hs-CRP）・IL-6・IL-17の有意な低下を示した。一方、通常CRP・TNF-α・IL-10・総抗酸化能には有意な変化は認められなかった。地中海食は野菜・果物・全粒穀物・豆類・魚介類・オリーブオイルを中心とし、赤身肉・砂糖・加工食品を制限する食事パターン。著者らは所見を確認するためのさらなる高品質試験の蓄積が必要であると指摘している。",
-      "harry_take": "患者さんから『食事で気をつけることは？』と聞かれたとき、33RCT・3476名のデータを根拠に『地中海食パターンはhs-CRPやIL-6といった炎症指標を下げる研究があります』と伝えられる知見です🦔 青魚・オリーブオイル・野菜・豆類を増やし、加工食品を減らすという方向性は、炎症や慢性疼痛を抱える患者さんへの食生活の参考として自然に会話に織り込めます。食事は薬ではないので、特定の症状を治すとは言わず、あくまで生活習慣の見直しの一環として提案しましょう。"
+      "id": "20261203-02",
+      "category": "スポーツ医学・運動",
+      "title": "競技・エリート持久系アスリートの運動後回復法ネットワークメタ解析（16RCT・273名）──冷水浴・マッサージ・加圧ウェア等の物理的回復法はいずれも受動的回復を上回る証拠を示せず（Frontiers in Sports and Active Living；doi:10.3389/fspor.2026.1876924；PMID:42683395；2026年）",
+      "source": "Frontiers in Sports and Active Living（Physical recovery modalities in competitive and elite endurance athletes: a systematic review and network meta-analysis；doi:10.3389/fspor.2026.1876924；PMID:42683395；Front Sports Act Living；2026年）",
+      "source_url": "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.1876924/full",
+      "summary": "競技・エリートレベルの持久系アスリートを対象に、各種物理的回復法（冷水浴・クライオセラピー・神経筋電気刺激・マッサージ・加圧ウェア・積極的回復）の効果を検討した16RCT・273名のSR＆ネットワークメタ解析（doi:10.3389/fspor.2026.1876924；2026年）。いずれの物理的回復法も、受動的回復（安静）と比較して検討した全アウトカムで有意な優位性を示すエビデンスは得られなかった。14試験がネットワーク解析に含まれた。著者らは各試験の手法的異質性・対象者・測定時期の違いから、エビデンスの確実性には限界があると指摘している。",
+      "harry_take": "「アイスバス・マッサージ・加圧ウェアのどれが一番いい？」という問いに、このNMAは「どれも受動的回復（十分な睡眠・栄養・安静）を超えるエビデンスはない」という結論を示しています🦔 競技アスリート限定の知見ですが、施術後の患者さんに「からだを回復させる基本は睡眠と食事です」と根拠を持って伝えられることは、施術家としての信頼感にもつながります。"
     },
     {
-      "id": "20261202-03",
-      "category": "集客・業界トレンド",
-      "title": "整骨院・鍼灸院のAI検索（LLMO）対策が2026年の集客課題に──ChatGPT・Geminiでの「地域名＋症状」検索が急増、Q&Aページ・構造化データ整備が選ばれる治療院の新条件（bonweb.jp；2026年）",
-      "source": "bonweb.jp（AIに選ばれる整骨院・接骨院になるには？ LLMO対策の3つの柱【2026年版】；https://bonweb.jp/llmo-seikotsuin-ai-recommendation/；2026年）",
-      "source_url": "https://bonweb.jp/llmo-seikotsuin-ai-recommendation/",
-      "summary": "患者がChatGPT・Gemini等の生成AI検索ツールで「○○区 腰痛 整骨院」などと質問し、AIが薦めた院から選ぶ行動が2026年に広がりつつある。整骨院・鍼灸院向けの業界コラムでは「LLMO（大規模言語モデル最適化）対策」として対応を呼びかける動きが増えている。AIは信頼性の高い情報源の内容をもとに院を紹介するため、ホームページにE-E-A-T（経験・専門性・権威性・信頼性）を明示したQ&Aコンテンツや、構造化データ（Schema.org）の実装、Googleビジネスプロフィールの最適化が選ばれる院の新たな要件として挙げられている。LLMOはGEO（Google AI Overview対策）・AIO（統合AI検索対策）とも呼ばれ、従来のSEO・MEOとの複合的な運用が推奨されている。なお、あはき・柔整広告ガイドライン（医政発0218第1号）との整合性を保ちながらコンテンツを設計することが大前提で、症状名と施術表現を組み合わせた不用意なAI向けコンテンツ作成はガイドライン違反のリスクがある点に注意が必要。",
-      "harry_take": "「Googleで検索すれば患者が来た時代」から「AIに薦めてもらう時代」へのシフトが始まっています🦔 まず自院の院名・住所・施術内容・院長プロフィールをホームページで明確に構造化し、患者さんからよく聞かれる質問をQ&A形式でまとめる——この2点が今すぐできるLLMO対策の出発点です。AIが読むコンテンツは人間が読んでも自然な文章なので、過去に書いた記事やGoogleビジネスプロフィールを見直すだけでも第一歩になります。"
+      "id": "20261203-03",
+      "category": "柔道整復・外傷",
+      "title": "脆弱性骨折後の運動介入SR&MA（26研究・4142名）──筋力・バランス・移動能力訓練の組み合わせが身体機能を有意に改善、高齢者骨折後リハビリの根拠が積み上がる（Journal of Clinical Medicine；doi:10.3390/jcm15082884；2026年）",
+      "source": "Journal of Clinical Medicine（Physical Exercise After Fragility Fractures: A Systematic Review and Meta-Analysis of Function and Morbidity；doi:10.3390/jcm15082884；J Clin Med 15(8):2884；2026年）",
+      "source_url": "https://doi.org/10.3390/jcm15082884",
+      "summary": "脆弱性骨折後患者を対象とした26件の研究・4,142名（平均年齢約75歳、女性約80%）を統合したSR&MAが、Journal of Clinical Medicine（doi:10.3390/jcm15082884；2026年）に掲載された。介入は筋力訓練・バランストレーニング・移動能力・機能訓練を組み合わせたマルチコンポーネント型運動プログラムが中心であった。運動介入は身体機能アウトカムを有意に改善した。高齢者・骨粗しょう症を背景とした脆弱性骨折後のリハビリにおいて、安全かつ個別化された運動指導の重要性が示されている。",
+      "harry_take": "骨折後は「安静が一番」という意識が根強いですが、このSR&MAは積極的な運動介入が身体機能回復を後押しすることを4142名のデータで示しています🦔 柔整師として骨折後患者さんのリハビリに関わる際は、「いつから・何を・どんな強度で」を主治医や理学療法士と連携しながら設計することが大切です。まず安全な範囲での荷重・可動域の段階的回復から始め、患者さんの生活機能を軸に目標を立てましょう。"
     }
   ],
   "weekly": {
-    "title": "今週の視点：12/2（水）──手技・徒手療法・栄養・食事・集客、週の折り返し3テーマ",
-    "lead": "先週後半から今週にかけて7カテゴリをひと回り。11/27（金）号は手技・徒手療法（筋膜マニピュレーション SR&MA；Trybulski et al.；J Man Manip Ther；doi:10.1080/10669817.2025.2486110）・柔道整復・外傷（腱板関連肩痛×運動療法 SR&MA；Musculoskeletal Science and Practice；doi:10.1016/j.msksp.2026.103556）・栄養・食事（オメガ3脂肪酸×慢性疼痛 SR&MA；Xie et al.；Frontiers in Medicine；doi:10.3389/fmed.2025.1654661）、11/28（土）号は鍼灸・東洋医学（三才配穴×原発性不眠症 RCT；Zhao et al.；NSS；doi:10.2147/NSS.S590127）・スポーツ医学・運動（術前運動プレハビリテーション SR&MA；J Cancer Survivorship；PMID:42667547）・集客・業界トレンド（LLMO×治療院集客；Uravation）、11/29（日）号は手技・徒手療法（徒手療法×うつ症状 SR；Schulz＆Huzij；J Osteopathic Medicine；doi:10.1515/jom-2025-0214）・栄養・食事（ビタミンD×慢性脊椎疼痛 横断調査n=698；Frontiers in Nutrition；doi:10.3389/fnut.2026.1815557）・AI×治療院経営（電子カルテ「カルッテ」音声×AI要約；株式会社クロスリンク）、11/30（月）号は鍼灸・東洋医学（慢性腰痛×鍼治療 SR&MA；Sotiropoulos et al.；SICOT-J；doi:10.1051/sicotj/2025061；2026年2月）・スポーツ医学・運動（ACSM基準×慢性腰痛運動効果 SR&MA；Frontiers in Physiology；doi:10.3389/fphys.2026.1725132）・集客・業界トレンド（あはき・柔整広告ガイドライン改定；医政発0218第1号；2025年2月）、12/1（火）号は鍼灸・東洋医学（MSAT急性頸部痛 RCT；Chinese Medicine；doi:10.1186/s13020-026-01332-0）・柔道整復・外傷（固有感覚トレーニング×足関節捻挫予防 SR&MA；BMC Musculoskeletal Disorders；Shen et al.；doi:10.1186/s12891-026-10677-4）・AI×治療院経営（プラスケアシステム AI施術報告書自動生成β版；2026年3月）を配信した。12/2（水）号は手技・徒手療法（CIPN×徒手介入 SR&MA；Supportive Care in Cancer；doi:10.1007/s00520-026-10530-3；2026年3月）・栄養・食事（地中海食×炎症バイオマーカー SR&MA；Nutrition Reviews；doi:10.1093/nutrit/nuaf213；2026年）・集客・業界トレンド（整骨院・鍼灸院のLLMO対策；bonweb.jp；2026年）の3本で水曜日をお届けした。",
+    "title": "今週の視点：12/3（木）──鍼灸・東洋医学・スポーツ医学・運動・柔道整復の3テーマ",
+    "lead": "今週（12/1〜12/3）はこれまでの週に続き7カテゴリをまんべんなくカバー。12/1（火）号は鍼灸・東洋医学（MSAT急性頸部痛 RCT；Chinese Medicine；doi:10.1186/s13020-026-01332-0）・柔道整復・外傷（固有感覚トレーニング×足関節捻挫予防 SR&MA；BMC Musculoskeletal Disorders；doi:10.1186/s12891-026-10677-4）・AI×治療院経営（プラスケアシステム AI施術報告書自動生成β版；2026年3月）、12/2（水）号は手技・徒手療法（CIPN×徒手介入 SR&MA；Supportive Care in Cancer；doi:10.1007/s00520-026-10530-3）・栄養・食事（地中海食×炎症バイオマーカー SR&MA；Nutrition Reviews；doi:10.1093/nutrit/nuaf213）・集客・業界トレンド（整骨院・鍼灸院のLLMO対策；bonweb.jp）を配信。本日12/3（木）号は以下の3本。",
     "points": [
-      "化学療法誘発性末梢神経障害（CIPN）患者を対象とした11件のRCTのSR&MAで、マッサージ・リフレクソロジー・指圧の徒手介入がQoL改善でSMD=1.05（P<0.00001）の有意な効果を示した（Supportive Care in Cancer；doi:10.1007/s00520-026-10530-3；2026年3月）。エビデンスの確実性は低〜非常に低く、高い異質性があるため適用には医師との連携と慎重な解釈が前提",
-      "地中海食（野菜・果物・魚介・オリーブオイル中心、赤身肉・加工食品制限）が33RCT・3476名のSR&MAでhs-CRP・IL-6・IL-17を有意に低下（Nutrition Reviews；doi:10.1093/nutrit/nuaf213；2026年）。慢性疼痛・炎症を抱える患者さんへの食生活指導の参考根拠として使える一方、特定の疾患への効果を断定しない説明が必要",
-      "ChatGPT・Gemini等で「地域名＋症状」検索し院を選ぶ患者行動が2026年に拡大しつつある。LLMO（大規模言語モデル最適化）対策としてE-E-A-Tを明示したQ&Aコンテンツ・構造化データ整備が選ばれる治療院の新要件に。あはき・柔整広告ガイドライン（医政発0218第1号）との整合性確認がコンテンツ制作の大前提（bonweb.jp；2026年）"
+      "難治性足底腱膜炎患者120名のRCTで、高強度鍼治療群が待機コントロール群と比較し16週まで有意な疼痛軽減を維持（Complementary Therapies in Medicine；doi:10.1016/j.ctim.2026.103329；2026年）。シャムコントロール群なしのためプラセボ効果の除外は行われておらず、効果の解釈には留意が必要",
+      "競技・エリート持久系アスリート対象の16RCT・273名のネットワークメタ解析で、冷水浴・マッサージ・加圧ウェア等の物理的回復法はいずれも受動的回復（安静・睡眠・栄養）を上回る有意な効果を示せなかった（Frontiers in Sports and Active Living；doi:10.3389/fspor.2026.1876924；2026年）。限られた試験数・異質性等によりエビデンスの確実性に限界あり",
+      "脆弱性骨折後患者対象の26研究・4142名のSR&MAで、筋力・バランス・移動能力を組み合わせた運動プログラムが身体機能を有意に改善（Journal of Clinical Medicine；doi:10.3390/jcm15082884；2026年）。高齢者骨折後の積極的リハビリの根拠として柔整・リハビリ現場で活用可能"
     ]
   }
 }
