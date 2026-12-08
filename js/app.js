@@ -13,6 +13,7 @@ const getJSON = async (path) => {
 
 let EDITIONS = []; // [{date, label}] newest first
 let LATEST = null;
+let ITEM_VIDEOS = {}; // {itemのid: {long:{id,title}, short:{id,title}}}（scripts/shinkyu_okuyuki_videos.py が書く）
 
 async function init() {
   try {
@@ -20,6 +21,7 @@ async function init() {
     EDITIONS = idx.editions || [];
     if (!EDITIONS.length) throw new Error("配信された号がまだありません");
     LATEST = EDITIONS[0].date;
+    try { ITEM_VIDEOS = await getJSON("data/item_videos.json"); } catch (e) { ITEM_VIDEOS = {}; }
     await showEdition(LATEST);
     renderBackNumbers();
     renderDeep();
@@ -57,6 +59,7 @@ function renderEdition(data, date) {
       <h2 class="card-title">${esc(item.title)}</h2>
       <p class="card-summary">${esc(item.summary)}</p>
       ${item.source_url ? `<p class="card-source"><a href="${esc(item.source_url)}" target="_blank" rel="noopener">${esc(item.source || "出典")}</a></p>` : ""}
+      ${itemVideos(item)}
       ${item.harry_take ? `
       <div class="harry">
         <div class="harry-label">🦔 ハリーの視点</div>
@@ -77,6 +80,18 @@ function renderEdition(data, date) {
   } else {
     wEl.innerHTML = `<p style="color:#54605b">この号の特集はありません。</p>`;
   }
+}
+
+// そのニュースを話した動画（2026-12-08 社長「それぞれのニュースの動画あればリンク付けて」）
+function itemVideos(item) {
+  const v = ITEM_VIDEOS[item.id];
+  if (!v) return "";
+  const ok = (x) => x && /^[A-Za-z0-9_-]{11}$/.test(x.id || "");
+  const deep = String(item.id || "") >= "20261209";
+  const links = [];
+  if (ok(v.long)) links.push(`<a class="vlink" href="https://youtu.be/${v.long.id}" target="_blank" rel="noopener">▶ ${deep ? "深掘りの動画" : "この号の動画（3本まとめて）"}</a>`);
+  if (ok(v.short)) links.push(`<a class="vlink short" href="https://youtube.com/shorts/${v.short.id}" target="_blank" rel="noopener">▶ ショート（1分）</a>`);
+  return links.length ? `<p class="card-videos">${links.join("")}</p>` : "";
 }
 
 // 深掘り＝YouTubeの長尺の回（data/videos.json・毎朝の収集が scripts/shinkyu_okuyuki_videos.py で足す）

@@ -219,3 +219,8 @@ body {
 .deep-date { font-size: 12px; color: var(--ink-soft); }
 .deep-title { font-size: 17px; line-height: 1.55; margin-top: 4px; color: var(--ink); }
 .deep-empty { padding: 20px; color: var(--ink-soft); background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+
+/* ── ニュースごとの動画リンク（2026-12-08） ── */
+.card-videos { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+.card-videos .vlink { display: inline-block; padding: 7px 12px; border: 1px solid var(--green); border-radius: 999px; color: var(--green); font-size: 14px; font-weight: 700; text-decoration: none; line-height: 1.4; }
+.card-videos .vlink.short { border-color: var(--line); color: var(--ink-soft); font-weight: 600; }
