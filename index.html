@@ -3,14 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>鍼灸師・あん摩マッサージ指圧師・柔道整復師・整体師のための3分ニュース ─ e-life</title>
+  <title>鍼灸ニュースの奥行き ─ 鍼灸・手技のニュースを、背景から｜e-life</title>
+  <meta name="description" content="鍼灸・あん摩マッサージ指圧・手技の研究と業界のニュース。毎朝の3本と、1つを背景から掘り下げる深掘りの回。">
   <link rel="stylesheet" href="css/style.css">
   <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#15332b">
+  <meta name="theme-color" content="#7a3a2e">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='84'>📰</text></svg>">
+  <link rel="icon" href="assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
 <!-- GA4（アプリとからだ）＋本人の印 2026-11-26 -->
 <script>(function(){try{var k="nagomi_owner",s=window.localStorage,q=location.search,m=0;if(/[?&]owner=1(&|#|$)/.test(q)){s.setItem(k,'1');m=1}else if(/[?&]owner=0(&|#|$)/.test(q)){s.removeItem(k);m=2}if(s.getItem(k)==='1'){var d=["G-5M64W3P546"];for(var i=0;i<d.length;i++){window['ga-disable-'+d[i]]=true}}if(m){var t=function(){try{var b=document.createElement('div');b.textContent=m===1?"\u672c\u4eba\u306e\u5370\u3092\u3064\u3051\u307e\u3057\u305f\uff08\u3053\u306e\u30d6\u30e9\u30a6\u30b6\u306f\u6570\u3048\u307e\u305b\u3093\uff09":"\u672c\u4eba\u306e\u5370\u3092\u5916\u3057\u307e\u3057\u305f\uff08\u3053\u306e\u30d6\u30e9\u30a6\u30b6\u3082\u6570\u3048\u307e\u3059\uff09";var y=b.style;y.position='fixed';y.right='12px';y.bottom='12px';y.zIndex='2147483647';y.background='rgba(20,20,20,.82)';y.color='#fff';y.font='12px/1.5 sans-serif';y.padding='6px 10px';y.borderRadius='6px';y.pointerEvents='none';document.body.appendChild(b);setTimeout(function(){try{b.parentNode.removeChild(b)}catch(e){}},3000)}catch(e){}};if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',t)}else{t()}}}catch(e){}})();</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5M64W3P546"></script>
@@ -23,19 +25,20 @@
     <div class="masthead-inner">
       <div class="brand">
         <span class="brand-mark">e-life</span>
-        <p class="brand-audience">鍼灸師・あん摩マッサージ指圧師・<br>柔道整復師・整体師のための</p>
-        <h1 class="brand-title">3分ニュース</h1>
+        <p class="brand-audience">鍼灸・手技のニュースを、背景から</p>
+        <h1 class="brand-title">鍼灸ニュースの奥行き</h1>
       </div>
-      <p class="brand-tagline" id="tagline">毎日3本だけ、お届けします。</p>
+      <p class="brand-tagline" id="tagline">毎朝の3本と、1つを掘り下げる深掘りの回。</p>
       <p class="edition" id="edition"></p>
     </div>
   </header>
 
   <!-- Tabs -->
   <nav class="tabs">
-    <button class="tab active" data-view="today">今日の3本</button>
+    <button class="tab active" data-view="today">毎朝の3本</button>
+    <button class="tab" data-view="deep">深掘り</button>
     <button class="tab" data-view="weekly">今週の特集</button>
-    <button class="tab" data-view="back">バックナンバー</button>
+    <button class="tab" data-view="back">過去の号</button>
   </nav>
 
   <main class="main">
@@ -45,6 +48,12 @@
         過去の号を表示中です ── <a href="#" id="backToLatest">最新号へ戻る</a>
       </div>
       <div id="newsList" class="news-list"></div>
+    </section>
+
+    <!-- Deep dives（2026-12-08〜 YouTubeの長尺の回） -->
+    <section class="view" id="view-deep">
+      <p class="back-intro">1つのニュースを、背景・研究・言えること／言えないことまで。YouTubeの深掘りの回です。</p>
+      <div id="deepList" class="deep-list"></div>
     </section>
 
     <!-- Weekly -->
@@ -64,14 +73,14 @@
     <section class="ms-band" aria-label="続きを見のがさないために">
       <p class="ms-h">続きを見のがさないために</p>
       <div class="ms-btns"><a class="ms-btn main" href="https://www.youtube.com/channel/UCHBLOm_5PKLLZqsM5_RqQeA?sub_confirmation=1" target="_blank" rel="noopener">YouTubeでチャンネル登録</a></div>
-      <p class="ms-note">その号の3本を、YouTubeの動画でもお届けしています。</p>
+      <p class="ms-note">1つのニュースを背景から掘り下げる回を、YouTubeでお届けしています。</p>
     </section>
     <p class="foot-links">
       <a href="https://e-life.work/" target="_blank" rel="noopener">e-life ブログ</a>
       <span>・</span>
       <a href="https://elifeyagami.substack.com/" target="_blank" rel="noopener">無料メルマガ</a>
     </p>
-    <p class="foot-note">毎日3本だけ。続きは、あなたの治療院で。</p>
+    <p class="foot-note">鍼灸ニュースの奥行き ─ 続きは、あなたの治療院で。</p>
   </footer>
 
   <script src="js/app.js"></script>

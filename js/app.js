@@ -1,4 +1,4 @@
-// 3分ニュース ─ e-life PWA
+// 鍼灸ニュースの奥行き（旧 3分ニュース） ─ e-life PWA
 // data/index.json（号の一覧）→ data/editions/<date>.json（各号）を読み込む。
 // 最新号をデフォルト表示し、バックナンバーから過去号も読める。
 
@@ -22,6 +22,7 @@ async function init() {
     LATEST = EDITIONS[0].date;
     await showEdition(LATEST);
     renderBackNumbers();
+    renderDeep();
   } catch (e) {
     document.getElementById("newsList").innerHTML =
       `<p style="padding:24px;color:#54605b">ニュースを読み込めませんでした。<br>${esc(e.message)}</p>`;
@@ -35,7 +36,7 @@ async function showEdition(date) {
 
 function renderEdition(data, date) {
   const tagEl = document.getElementById("tagline");
-  if (data.tagline && tagEl) tagEl.textContent = data.tagline;
+  // 2026-12-08 改名：号の tagline（「毎日3本だけ…」）は使わず、index.html の合い言葉のまま
   document.getElementById("edition").textContent = data.edition_label || data.edition || "";
 
   // 最新でなければ「バックナンバー表示中」バナー
@@ -76,6 +77,29 @@ function renderEdition(data, date) {
   } else {
     wEl.innerHTML = `<p style="color:#54605b">この号の特集はありません。</p>`;
   }
+}
+
+// 深掘り＝YouTubeの長尺の回（data/videos.json・毎朝の収集が scripts/shinkyu_okuyuki_videos.py で足す）
+async function renderDeep() {
+  const el = document.getElementById("deepList");
+  let vids = [];
+  try { vids = (await getJSON("data/videos.json")).videos || []; } catch (e) { vids = []; }
+  if (!vids.length) {
+    el.innerHTML = `<p class="deep-empty">深掘りの回は、公開されるとここに並びます。</p>`;
+    return;
+  }
+  el.innerHTML = vids.map((v) => {
+    const id = /^[A-Za-z0-9_-]{11}$/.test(v.id || "") ? v.id : "";
+    if (!id) return "";
+    return `
+    <article class="deep-card">
+      <div class="deep-frame"><iframe src="https://www.youtube-nocookie.com/embed/${id}" title="${esc(v.title)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <div class="deep-body">
+        <p class="deep-date">${esc(v.date)}</p>
+        <h2 class="deep-title">${esc(v.title)}</h2>
+      </div>
+    </article>`;
+  }).join("");
 }
 
 function renderBackNumbers() {

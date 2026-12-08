@@ -3,13 +3,13 @@
   --ink-soft: #54605b;
   --paper: #f7f5f0;
   --card: #ffffff;
-  --green: #15332b;
-  --green-mid: #2f8f6b;
+  --green: #7a3a2e;   /* 2026-12-08 鍼灸ニュースの奥行き＝弁柄（チャンネルのアイコンと同じ系統・彩度を落とす） */
+  --green-mid: #9a4a3a;
   --gold: #b08a3e;
-  --green-ink: #287a5b;  /* 白い地に文字として置く緑（--green-mid #2f8f6b は白地で比3.99） */
-  --gold-lit: #be9747;   /* 濃緑の帯の上に置く金（--gold は比4.25） */
+  --green-ink: #8c3b2e;  /* 白い地に文字として置く弁柄（白地で比7以上） */
+  --gold-lit: #e7cd92;   /* 弁柄の帯の上に置く金（比4.5以上） */
   --line: #e6e1d6;
-  --shadow: 0 6px 24px rgba(21, 51, 43, 0.08);
+  --shadow: 0 6px 24px rgba(122, 58, 46, 0.08);
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -205,7 +205,17 @@ body {
 .ms-band{margin:32px auto 0;padding:24px 16px 28px;border-top:1px solid rgba(0,0,0,.14);text-align:center}
 .ms-band .ms-h{margin:0 0 14px;font-weight:700;font-size:16px;line-height:1.6}
 .ms-band .ms-btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:760px;margin:0 auto}
-.ms-band a.ms-btn{display:inline-block;padding:11px 18px;border:1px solid #15332b;border-radius:var(--radius,6px);color:#15332b;text-decoration:none;font-size:15px;line-height:1.4}
+.ms-band a.ms-btn{display:inline-block;padding:11px 18px;border:1px solid var(--green);border-radius:var(--radius,6px);color:var(--green);text-decoration:none;font-size:15px;line-height:1.4}
 .ms-band a.ms-btn.main{border-width:2px;font-weight:700}
 .ms-band a.ms-btn:hover{opacity:.75}
 .ms-band .ms-note{margin:12px auto 0;max-width:620px;font-size:13px;line-height:1.7;opacity:.75}
+
+/* ── 深掘り（YouTubeの長尺の回・2026-12-08） ── */
+.deep-list { display: grid; gap: 18px; }
+.deep-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); }
+.deep-frame { position: relative; aspect-ratio: 16 / 9; background: #000; }
+.deep-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.deep-body { padding: 14px 16px 16px; }
+.deep-date { font-size: 12px; color: var(--ink-soft); }
+.deep-title { font-size: 17px; line-height: 1.55; margin-top: 4px; color: var(--ink); }
+.deep-empty { padding: 20px; color: var(--ink-soft); background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
