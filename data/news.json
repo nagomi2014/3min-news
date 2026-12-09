@@ -1,43 +1,43 @@
 {
-  "edition": "2026-12-09",
-  "edition_label": "2026年12月9日（水）",
+  "edition": "2026-12-10",
+  "edition_label": "2026年12月10日（木）",
   "tagline": "毎日3本だけ、お届けします。",
   "items": [
     {
-      "id": "20261209-01",
-      "category": "手技・徒手療法",
-      "title": "頸椎＋横隔膜の徒手療法×呼吸再教育RCT──非特異的慢性頸部痛90名で疼痛・頸部機能障害・呼吸アウトカムを従来理学療法より有意に改善（Journal of Clinical Medicine；vol.15 no.11 p.4266；doi:10.3390/jcm15114266；PMID:42279128；2026年）",
-      "source": "Journal of Clinical Medicine（The Effectiveness of Cervical Spine and Diaphragm Manual Therapy Combined with Breathing Re-Education Exercises on Musculoskeletal, Respiratory and Psychophysiological Outcomes in Patients with Non-Specific Chronic Neck Pain: A Randomized Controlled Trial；vol.15 no.11 p.4266；doi:10.3390/jcm15114266；PMID:42279128；2026年）",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42279128/",
-      "summary": "非特異的慢性頸部痛をもつ成人90名を（1）頸椎＋横隔膜の徒手療法×呼吸再教育、（2）頸椎徒手療法×偽横隔膜手技、（3）従来理学療法の3群に無作為割り付けしたRCT（Journal of Clinical Medicine；doi:10.3390/jcm15114266；PMID:42279128；2026年）。頸椎＋横隔膜群は従来理学療法群に比べ疼痛強度で平均差 −2.15（95%CI −2.50〜−1.79）の有意な改善を示し、すべての呼吸二次アウトカムでも最も顕著な改善が確認された。頸部機能障害（NDI）は頸椎＋横隔膜群・偽横隔膜群ともに従来群より改善し、両群間に差はなかった。評価はベースライン・1カ月・4カ月に実施。横隔膜手技の呼吸機能への効果が疼痛改善にも関与する可能性を示唆している。",
-      "harry_take": "頸部痛に「横隔膜まで」アプローチすると呼吸アウトカムも改善した、というのは施術家の発想を広げるデータです🦔 頸部痛の患者さんが呼吸も浅くなっているケースはよく目にしますよね。ただし偽横隔膜群でも頸部障害は改善しており、プラセボ効果の影響も丁寧に考える必要があります。"
-    },
-    {
-      "id": "20261209-02",
+      "id": "20261210-01",
       "category": "鍼灸・東洋医学",
-      "title": "抑うつを伴う慢性疼痛への鍼治療SR&MA──10RCT・761名で薬物療法と同等の鎮痛・抗うつ効果を示し副作用発現率は有意に低い（Frontiers in Psychiatry；doi:10.3389/fpsyt.2026.1845974；PMID:42305850；2026年6月）",
-      "source": "Frontiers in Psychiatry（The efficacy of acupuncture for depression-associated chronic pain: a systematic review and meta-analysis；doi:10.3389/fpsyt.2026.1845974；PMID:42305850；2026年6月）",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42305850/",
-      "summary": "うつ症状を伴う慢性疼痛に対する鍼治療の有効性と安全性を検討したSR&MA（Frontiers in Psychiatry；doi:10.3389/fpsyt.2026.1845974；PMID:42305850；10RCT・参加者761名；2026年6月）。鍼治療は従来の経口薬物療法と比較して抗うつ効果・鎮痛効果ともに同等であることが示され、副作用発現リスクは鍼群で有意に低かった（相対リスク0.40、95%CI 0.27〜0.60）。期間別の分析では4週間の治療コースはうつ症状改善に優れ、長期施術は鎮痛効果でより大きな利益が示唆された。対象RCT数・参加者数が限られており、慢性疼痛とうつの両方をもつ患者層への一般化には継続的な検証が必要とされる。",
-      "harry_take": "痛みとうつが重なる患者さんは臨床でよく出会います🦔 薬と同程度の効果が示唆されつつ副作用リスクが低い点が「補助的選択肢」として評価されるポイントかもしれません。RCT数は10試験・761名なので、今後の積み重ねに注目です。患者さんへの期待値調整は丁寧に。"
+      "title": "動作誘導鍼（MSAT）×急性頸部痛の多施設RCT──従来鍼より疼痛・機能障害の改善が早期に得られ、安全性も確認（Chinese Medicine；doi:10.1186/s13020-026-01332-0；PMID:41572363；2026年）",
+      "source": "Chinese Medicine（Effectiveness and safety of motion style acupuncture treatment for acute neck pain: a multicenter randomized controlled trial；doi:10.1186/s13020-026-01332-0；PMID:41572363；2026年）",
+      "source_url": "https://link.springer.com/article/10.1186/s13020-026-01332-0",
+      "summary": "VAS 5点以上の急性頸部痛をもつ成人128名を、動作誘導鍼（MSAT）群と従来鍼群に1:1で無作為割り付けした多施設RCT（Chinese Medicine；doi:10.1186/s13020-026-01332-0；PMID:41572363；2026年）。週2〜3回・2週間の施術を行い、疼痛強度・頸部機能障害・生活の質を評価した。MSAT群は従来鍼群に比べ疼痛強度の改善が早期に得られ、機能障害スコアも有意に改善したと報告されている。安全性においても両群間で大きな差はなく、急性頸部痛への非薬物療法としての選択肢としての可能性が示唆された。研究チームは急性頸部痛に対する高品質なRCTはまだ少なく、慢性頸部痛と比べエビデンスの蓄積が必要な段階と指摘している。",
+      "harry_take": "施術室でよく出会う「急な頸部痛」に、動作を組み合わせた鍼が従来鍼より早期改善を示した可能性を報告したデータです🦔 ただし現時点は「可能性の示唆」段階であり、どの患者さんにも一様に当てはまるとは限りません。急性期の適応判断は症状をみながら慎重に。"
     },
     {
-      "id": "20261209-03",
-      "category": "栄養・食事",
-      "title": "食事由来ビタミンD摂取量が多いほど慢性脊椎関連痛の日常生活支障（pain interference）が小さい──中国成人横断調査でサプリメント摂取との独立した関連も確認（Frontiers in Nutrition；doi:10.3389/fnut.2026.1815557；PMID:42180577；2026年）",
-      "source": "Frontiers in Nutrition（Dietary and supplemental vitamin D intake and pain interference in adults with chronic spine-related pain: a cross-sectional survey study；doi:10.3389/fnut.2026.1815557；PMID:42180577；2026年）",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42180577/",
-      "summary": "慢性脊椎関連痛（慢性腰痛・頸部痛など）をもつ中国成人を対象に、食事由来・サプリメント由来のビタミンD摂取量と痛みによる日常生活支障（pain interference）の関連を検討した横断調査（Frontiers in Nutrition；doi:10.3389/fnut.2026.1815557；PMID:42180577；2026年）。食事由来のビタミンD摂取量が多いグループほど痛みによる生活への支障が小さい傾向が示され、サプリメントの定期摂取との独立した関連も確認された。横断研究のため因果関係の確定には介入研究による追加検証が必要であり、食事内容・個人の消化吸収能・日照時間など交絡因子を考慮した解釈が求められる。施術と組み合わせた栄養指導の根拠として参照するにあたっては、過剰摂取リスクや個々の栄養状態の評価も踏まえた慎重な対話が大切である。",
-      "harry_take": "「ビタミンDが少ないと痛みが日常生活に影響しやすいかも」という視点は、患者さんとの会話の糸口になりそうです🦔 ただし横断研究なので「増やせば痛みが減る」とは断言できません。魚・きのこ・日光浴など日常の中でさりげなく伝えるのがベターです。硬さは強さより速さで戻る——ビタミンDも「急に大量に」でなく継続が大事です。"
+      "id": "20261210-02",
+      "category": "スポーツ医学・運動",
+      "title": "回旋筋腱板関連肩痛への運動療法SR&MA──全体では有意差なし（SMD=0.01）も、ラケットスポーツ選手サブグループで大きな疼痛軽減効果（SMD=−0.94）（Frontiers in Bioengineering and Biotechnology；doi:10.3389/fbioe.2026.1840050；2026年）",
+      "source": "Frontiers in Bioengineering and Biotechnology（A systematic review and meta-analysis of the efficacy of exercise therapy for the rehabilitation of rotator cuff-related shoulder pain: a subgroup analysis of racquet sport athletes；doi:10.3389/fbioe.2026.1840050；8RCT・417名；2026年）",
+      "source_url": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1840050/full",
+      "summary": "回旋筋腱板関連肩痛に対する運動療法の有効性を検証したSR&MA（Frontiers in Bioengineering and Biotechnology；doi:10.3389/fbioe.2026.1840050；8RCT・参加者417名；2026年）。全体の統合解析では対照群との疼痛差はほぼなく（SMD=0.01）、高い異質性（I²=96.5%）も確認された。一方、ラケットスポーツ選手を対象としたサブグループ解析では有意な疼痛軽減が示された（SMD=−0.94）。サブグループ解析は仮説生成的な位置づけであり、RCT数・参加者数が限られているため確定的な結論には至っておらず、競技種目特異的な比較試験での追加検証が求められるとされている。",
+      "harry_take": "「ラケット競技の肩」という特定集団で運動療法の効果量が大きく出た点は興味深いですよね🦔 競技の動作特性がリハビリの反応性に影響している可能性もあります。ただしサブグループ解析なので確定証拠ではありません——種目ごとに適切なアプローチを探っていく素材として見てほしいデータです。"
+    },
+    {
+      "id": "20261210-03",
+      "category": "柔道整復・外傷",
+      "title": "急性足関節外側捻挫（Ⅰ〜Ⅱ度）へのPEACE＆LOVEリハビリにアイシング追加RCT──短期的な疼痛・腫脹軽減に有意差あり、4週時点での付加的臨床価値は不確か（Journal of Science and Medicine in Sport；PMID:42869718；2026年）",
+      "source": "Journal of Science and Medicine in Sport（Cryotherapy added to PEACE & LOVE rehabilitation for acute lateral ankle sprain in physically active adults: A randomized controlled trial in sports rehabilitation；PMID:42869718；2026年）",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42869718/",
+      "summary": "活動的な成人60名（Ⅰ〜Ⅱ度の急性足関節外側捻挫）を、（1）アイシング＋PEACE＆LOVEリハビリ群と（2）室温ゲルパック（シャム対照）＋PEACE＆LOVEリハビリ群に無作為割り付けしたRCT（Journal of Science and Medicine in Sport；PMID:42869718；60名；2026年）。全員が4週間の段階的リハビリプログラムを完了した。アイシング群では疼痛・腫脹が統計的に有意に早期軽減されたと報告されている。ただし研究チームは、4週間の観察範囲ではPEACE＆LOVEへのアイシング追加の臨床的付加価値は不確かであり、疼痛軽減の差が日常機能回復に直結するかは今後の検証が必要としている。",
+      "harry_take": "「捻挫にアイシングを加えると短期的に痛みと腫れが軽減しやすい」という現場感覚に近い結果です🦔 ただし4週時点での機能的優位性は確認されていないので「アイシングで早く戻る」とは言えません。硬さは強さより速さで戻る——急性期こそ段階的リハビリの設計が肝心です。"
     }
   ],
   "weekly": {
-    "title": "今週の視点：12/9（水）──頸椎×横隔膜MT・鍼と抑うつ性慢性痛・ビタミンDと脊椎痛の3本立て",
-    "lead": "先週（12/1〜12/7）は7カテゴリをすべてカバーしました。今週は12/8（火）号でスポーツ医学・運動（ハムストリングL-プロトコルSR&MA）・柔道整復・外傷（慢性足関節不安定性バランストレーニングSR&MA；58研究2097名）・集客・業界トレンド（オンライン資格確認期限）を配信しました。本日12/9（水）号は以下の3本。",
+    "title": "今週の視点：12/10（木）──MSAT急性頸部痛RCT・ラケット競技と肩痛SR&MA・捻挫アイシング＋PEACE＆LOVE RCTの3本立て",
+    "lead": "今週（12/8〜12/10）は、スポーツ医学・柔道整復・集客（12/8）、手技療法・鍼灸・栄養（12/9）に続き、本日12/10（木）は鍼灸（急性頸部痛MSATの多施設RCT）・スポーツ医学（回旋筋腱板肩痛SR&MA）・柔道整復（急性足関節捻挫アイシングRCT）を配信しました。",
     "points": [
-      "非特異的慢性頸部痛90名のRCT（J Clin Med；doi:10.3390/jcm15114266；PMID:42279128；2026年）で、頸椎＋横隔膜の徒手療法×呼吸再教育が従来理学療法に比べ疼痛（MD −2.15）・呼吸アウトカムを有意に改善。横隔膜手技を加えることで呼吸機能への波及効果が確認される",
-      "うつを伴う慢性疼痛に対する鍼治療SR&MA（Front Psychiatry；doi:10.3389/fpsyt.2026.1845974；PMID:42305850；10RCT・761名；2026年）で、薬物療法と同等の鎮痛・抗うつ効果かつ副作用発現率は有意に低い（RR 0.40）。4週コースは抗うつに、長期施術は鎮痛に利点の示唆",
-      "慢性脊椎関連痛をもつ中国成人の横断調査（Front Nutr；doi:10.3389/fnut.2026.1815557；PMID:42180577；2026年）で、食事由来ビタミンD摂取量が多いほどpain interferenceが小さい傾向を確認。サプリメント摂取との独立した関連も示されており、観察データとして食事指導の参考になる"
+      "急性頸部痛128名の多施設RCT（Chinese Medicine；doi:10.1186/s13020-026-01332-0；PMID:41572363；2026年）で動作誘導鍼（MSAT）が従来鍼より疼痛・機能障害の早期改善を示した。急性頸部痛に対するエビデンス蓄積として注目",
+      "回旋筋腱板関連肩痛8RCT・417名のSR&MA（Front Bioeng Biotechnol；doi:10.3389/fbioe.2026.1840050；2026年）で全体の疼痛効果は有意差なし（SMD=0.01）も、ラケットスポーツ選手サブグループでは大きな疼痛軽減効果（SMD=−0.94）を確認",
+      "活動的成人60名の急性足関節外側捻挫RCT（J Sci Med Sport；PMID:42869718；2026年）でPEACE＆LOVEへのアイシング追加が短期疼痛・腫脹を有意に軽減。4週時点での付加的な臨床価値には慎重な見方も示されている"
     ]
   }
 }
