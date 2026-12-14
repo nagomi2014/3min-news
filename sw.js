@@ -1,7 +1,7 @@
 // 鍼灸ニュースの奥行き（旧 3分ニュース） ─ Service Worker
 // シェル（HTML/CSS/JS）はキャッシュ優先。号の一覧と各号は network-first で最新を取りに行く。
-const CACHE = "3min-news-v6";
-const SHELL = ["./", "./index.html", "./css/style.css", "./js/app.js", "./manifest.json"];
+const CACHE = "3min-news-v7";
+const SHELL = ["./", "./index.html", "./css/style.css", "./js/app.js", "./js/jp-wrap.js", "./manifest.json"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
